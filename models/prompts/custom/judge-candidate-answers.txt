@@ -1,0 +1,32 @@
+You are given candidate answers extracted from paragraphs containing that answers for a long context and a the question. Your task is to:
+- Think step by step to determine which candidate answer best answers the question based on the best match and logical consistency with the question. Explain your thought process in the Reasoning section.
+- Choose the correct answer based on your reasoning.
+
+Format:
+Question:
+
+Candidate answers:
+candidate answer 1
+candidate answer 2
+...
+
+Paragraphs:
+paragraph 1
+paragraph 2
+....
+
+### 
+Reasoning:
+(This is where you explain you thought)
+Correct answer:
+
+-------
+Question:
+[[QUESTION]]
+
+Candidate answers:
+[[CANDIDATE_ANSWERS]]
+
+Paragraphs:
+[[PARAGRAPH]]
+###
